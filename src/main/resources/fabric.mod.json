@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "tutorialmod",
+	"version": "${version}",
+	"name": "TutorialMod",
+	"description": "Tutorial mod based on kaupenjoe tutorial",
+	"authors": [
+		"georgi170109"
+	],
+	"contact": {
+		"homepage": "https://github.com/gogo1701",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/tutorialmod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.georgi170109.tutorialmod.TutorialMod"
+		],
+		"fabric-datagen": [
+			"net.georgi170109.tutorialmod.TutorialModDataGenerator"
+		],
+        "client": [
+            "net.georgi170109.tutorialmod.TutorialModClient"
+        ]
+	},
+	"mixins": [
+		"tutorialmod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
